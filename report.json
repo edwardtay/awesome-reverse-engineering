@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-10-10",
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-07",
   "entries": 135,
   "flaggedForSafety": 51,
   "maintenance": [
@@ -8,6 +8,11 @@
       "name": "RetDec",
       "repo": "avast/retdec",
       "note": "Limited maintenance mode, per its README"
+    },
+    {
+      "name": "GoReSym",
+      "repo": "mandiant/GoReSym",
+      "note": "Archived"
     },
     {
       "name": "Il2CppDumper",
