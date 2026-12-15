@@ -4,7 +4,7 @@
 
 > Tools and learning resources for understanding software you did not write: native binaries, Android and .NET apps, language runtimes, web apps, firmware and smart contracts. Every entry is reviewed for execution and disclosure risk, and maintenance status refreshes weekly from GitHub.
 
-**135 entries · 19 categories · reviewed 2026-10-10 · GitHub data 2026-12-07 · [Browse and search the website](https://edwardtay.github.io/awesome-reverse-engineering/)**
+**135 entries · 19 categories · reviewed 2026-10-10 · GitHub data 2026-12-15 · [Browse and search the website](https://edwardtay.github.io/awesome-reverse-engineering/)**
 
 ## Contents
 
@@ -126,7 +126,7 @@ Read and describe file structures by hand or with a grammar.
 | --------------------------------------------------- | ----------------- | ----------- | ----- | ---------------------------------------------------------------------------------------------------- |
 | [ImHex](https://github.com/WerWolv/ImHex)           | 2026-12 · ★ 56k   | Free        |       | Hex editor with a pattern language, data inspector and diffing for reverse engineering file formats. |
 | [010 Editor](https://www.sweetscape.com/010editor/) | website           | Paid        |       | Commercial hex editor whose binary templates parse hundreds of formats.                              |
-| [Kaitai Struct](https://kaitai.io/)                 | 2026-11 · ★ 4.8k  | Free        |       | Declarative format descriptions that compile to parsers in many languages, plus a web IDE.           |
+| [Kaitai Struct](https://kaitai.io/)                 | 2026-12 · ★ 4.8k  | Free        |       | Declarative format descriptions that compile to parsers in many languages, plus a web IDE.           |
 | [Malcat](https://malcat.fr/)                        | website           | Free · Paid | ▶️    | Hex editor, disassembler and analyser in one for fast file triage.                                   |
 
 
@@ -140,7 +140,7 @@ The engines everything else plugs into.
 
 | Tool                                            | Last push · Stars | Cost             | Flags    | Use it when                                                                                                                  |
 | ----------------------------------------------- | ----------------- | ---------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| [Ghidra](https://ghidra-sre.org/)               | 2026-12 · ★ 102k  | Free             | 🎭 ▶️    | NSA's decompiler with scripting, BSim similarity search and a team server. Many 2026 advisories: stay on the latest release. |
+| [Ghidra](https://ghidra-sre.org/)               | 2026-12 · ★ 103k  | Free             | 🎭 ▶️    | NSA's decompiler with scripting, BSim similarity search and a team server. Many 2026 advisories: stay on the latest release. |
 | [IDA Pro](https://hex-rays.com/)                | website           | Paid · Free tier | ☁️ 🎭 ▶️ | Industry standard. Free, Home and Pro Essential decompile in the cloud; never use cracked builds.                            |
 | [Binary Ninja](https://binary.ninja/)           | website           | Paid · Free tier | ▶️       | Layered intermediate languages that suit scripting; the free edition includes a local MCP server and debugger.               |
 | [radare2](https://github.com/radareorg/radare2) | 2026-12 · ★ 26k   | Free             | ▶️       | Scriptable command-line framework for quick triage and automation.                                                           |
@@ -220,7 +220,7 @@ Build your own analysis: parsing, disassembly, symbolic execution.
 | [Triton](https://github.com/JonathanSalwan/Triton)         | 2026-12 · ★ 4.4k  | Free | ▶️    | Dynamic symbolic execution and taint analysis library.                                             |
 | [Miasm](https://github.com/cea-sec/miasm)                  | 2026-11 · ★ 4k    | Free | ▶️    | Reverse engineering framework with IR, emulation and deobfuscation helpers.                        |
 | [LIEF](https://github.com/lief-project/LIEF)               | 2026-12 · ★ 5.7k  | Free |       | Parse and modify ELF, PE, Mach-O, DEX and OAT from Python, C++ or Rust.                            |
-| [Capstone](https://github.com/capstone-engine/capstone)    | 2026-12 · ★ 9.2k  | Free |       | Multi-architecture disassembly library; prefer the stable 5.x line.                                |
+| [Capstone](https://github.com/capstone-engine/capstone)    | 2026-12 · ★ 9.3k  | Free |       | Multi-architecture disassembly library; prefer the stable 5.x line.                                |
 | [Keystone](https://github.com/keystone-engine/keystone)    | 2026-11 · ★ 2.7k  | Free |       | Multi-architecture assembler library, Capstone's counterpart.                                      |
 
 
@@ -250,11 +250,11 @@ APK, DEX and JVM bytecode.
 | Tool                                                              | Last push · Stars | Cost | Flags | Use it when                                                                             |
 | ----------------------------------------------------------------- | ----------------- | ---- | ----- | --------------------------------------------------------------------------------------- |
 | [JADX](https://github.com/skylot/jadx)                            | 2026-12 · ★ 52k   | Free |       | DEX to Java decompiler with GUI; static analysis of APKs.                               |
-| [Apktool](https://github.com/iBotPeaches/Apktool)                 | 2026-12 · ★ 27k   | Free |       | Decode and rebuild APK resources and smali; install rebuilt APKs only on an emulator.   |
+| [Apktool](https://github.com/iBotPeaches/Apktool)                 | 2026-12 · ★ 28k   | Free |       | Decode and rebuild APK resources and smali; install rebuilt APKs only on an emulator.   |
 | [JEB](https://www.pnfsoftware.com/)                               | website           | Paid |       | Commercial decompiler aimed at obfuscated Android and Dalvik code.                      |
 | [Bytecode Viewer](https://github.com/Konloch/bytecode-viewer)     | 2026-10 · ★ 16k   | Free |       | Java and Android bytecode viewer with several decompilers side by side.                 |
 | [objection](https://github.com/sensepost/objection)               | 2026-10 · ★ 9.6k  | Free | ▶️    | Frida-powered runtime exploration for mobile apps you are authorised to test.           |
-| [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 2026-12 · ★ 22k   | Free | ▶️    | Automated static and dynamic mobile app audit; run the Docker image bound to localhost. |
+| [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 2026-12 · ★ 23k   | Free | ▶️    | Automated static and dynamic mobile app audit; run the Docker image bound to localhost. |
 | [Androguard](https://github.com/androguard/androguard)            | 2026-10 · ★ 6.5k  | Free |       | Python library for scripting APK, DEX and manifest analysis.                            |
 | [Recaf](https://github.com/Col-E/Recaf)                           | 2026-12 · ★ 7.5k  | Free |       | Modern Java bytecode editor and decompiler front end.                                   |
 
@@ -283,7 +283,7 @@ Mach-O, IPSW and Apple firmware.
 
 | Tool                                     | Last push · Stars | Cost | Flags | Use it when                                                                           |
 | ---------------------------------------- | ----------------- | ---- | ----- | ------------------------------------------------------------------------------------- |
-| [ipsw](https://github.com/blacktop/ipsw) | 2026-12 · ★ 4k    | Free |       | Swiss-army tool for IPSW, kernelcache, dyld_shared_cache and Mach-O analysis.         |
+| [ipsw](https://github.com/blacktop/ipsw) | 2026-12 · ★ 4.1k  | Free |       | Swiss-army tool for IPSW, kernelcache, dyld_shared_cache and Mach-O analysis.         |
 | [Corellium](https://www.corellium.com/)  | website           | Paid | ☁️    | Virtual Arm iOS and Android devices for research; owned by Cellebrite since Dec 2025. |
 
 
@@ -299,9 +299,9 @@ The runtime decides the tool. Check this table before opening a disassembler.
 | -------------------------------------------------------------------- | ----------------- | ---- | ----- | ------------------------------------------------------------------------------------------------------ |
 | [GoReSym](https://github.com/mandiant/GoReSym)                       | 2026-12 · ★ 1.1k  | Free | ⚠️    | Go: recovers function names, types and build info from stripped binaries.                              |
 | [blutter](https://github.com/worawit/blutter)                        | 2026-08 · ★ 2.9k  | Free |       | Flutter: analyses Dart AOT snapshots in libapp.so.                                                     |
-| [Il2CppDumper](https://github.com/Perfare/Il2CppDumper)              | 2024-08 · ★ 9.7k  | Free | ⚠️    | Unity IL2CPP: restores class and method metadata.                                                      |
+| [Il2CppDumper](https://github.com/Perfare/Il2CppDumper)              | 2024-08 · ★ 9.8k  | Free | ⚠️    | Unity IL2CPP: restores class and method metadata.                                                      |
 | [hermes-dec](https://github.com/P1sec/hermes-dec)                    | 2026-10 · ★ 1.3k  | Free |       | React Native Hermes bytecode disassembler and decompiler.                                              |
-| [pyinstxtractor](https://github.com/extremecoders-re/pyinstxtractor) | 2026-07 · ★ 4.5k  | Free |       | PyInstaller: extracts the bundled .pyc files.                                                          |
+| [pyinstxtractor](https://github.com/extremecoders-re/pyinstxtractor) | 2026-07 · ★ 4.6k  | Free |       | PyInstaller: extracts the bundled .pyc files.                                                          |
 | [pycdc](https://github.com/zrax/pycdc)                               | 2026-04 · ★ 4.7k  | Free |       | Python bytecode decompiler.                                                                            |
 | [GDRE Tools](https://github.com/GDRETools/gdsdecomp)                 | 2026-10 · ★ 4.6k  | Free |       | Godot: recovers projects and decompiles GDScript.                                                      |
 | [@electron/asar](https://github.com/electron/asar)                   | 2026-12 · ★ 2.9k  | Free |       | Electron: extract app.asar to read the app's JavaScript; pin the version.                              |
@@ -319,13 +319,13 @@ Bundles, source maps, traffic and undocumented APIs of services you use.
 
 | Tool                                                              | Last push · Stars | Cost        | Flags | Use it when                                                                                            |
 | ----------------------------------------------------------------- | ----------------- | ----------- | ----- | ------------------------------------------------------------------------------------------------------ |
-| [webcrack](https://github.com/j4k0xb/webcrack)                    | 2026-11 · ★ 3.1k  | Free        | ▶️    | Deobfuscates obfuscator.io output and unpacks webpack and browserify bundles.                          |
-| [mitmproxy](https://github.com/mitmproxy/mitmproxy)               | 2026-12 · ★ 47k   | Free        |       | Intercepting HTTPS proxy for your own apps' traffic; keep its CA on test devices only.                 |
-| [mitmproxy2swagger](https://github.com/alufers/mitmproxy2swagger) | 2026-11 · ★ 9.8k  | Free        |       | Turns captures into an OpenAPI spec; sanitize tokens first.                                            |
+| [webcrack](https://github.com/j4k0xb/webcrack)                    | 2026-12 · ★ 3.1k  | Free        | ▶️    | Deobfuscates obfuscator.io output and unpacks webpack and browserify bundles.                          |
+| [mitmproxy](https://github.com/mitmproxy/mitmproxy)               | 2026-12 · ★ 48k   | Free        |       | Intercepting HTTPS proxy for your own apps' traffic; keep its CA on test devices only.                 |
+| [mitmproxy2swagger](https://github.com/alufers/mitmproxy2swagger) | 2026-12 · ★ 9.8k  | Free        |       | Turns captures into an OpenAPI spec; sanitize tokens first.                                            |
 | [Wireshark](https://www.wireshark.org/)                           | website           | Free        |       | Packet analysis; never run the GUI as root.                                                            |
 | [Chrome DevTools](https://developer.chrome.com/docs/devtools/)    | website           | Free        |       | Sources with source maps, network panel and HAR export; use a separate browser profile with no wallet. |
 | [Burp Suite](https://portswigger.net/burp)                        | website           | Free · Paid |       | Intercepting proxy for testing web apps you are authorised to test.                                    |
-| [HTTP Toolkit](https://httptoolkit.com/)                          | 2026-12 · ★ 743   | Free · Paid |       | One-click interception for browsers, Android, Node and Docker.                                         |
+| [HTTP Toolkit](https://httptoolkit.com/)                          | 2026-12 · ★ 744   | Free · Paid |       | One-click interception for browsers, Android, Node and Docker.                                         |
 
 
 <p align="right">(<a href="#contents">back to top</a>)</p>
@@ -342,10 +342,10 @@ Extraction, emulation and audit of device images you own.
 | [binwalk](https://github.com/ReFirmLabs/binwalk)                 | 2026-08 · ★ 15k   | Free        |       | Signature scanning and entropy analysis (v3 is a Rust rewrite); never extract as root.                   |
 | [EMBA](https://github.com/e-m-b-a/emba)                          | 2026-12 · ★ 3.8k  | Free        | ▶️    | Full firmware audit with emulation, SBOM and CVE report; uses sudo, dedicated VM only.                   |
 | [FACT](https://github.com/fkie-cad/FACT_core)                    | 2026-12 · ★ 1.5k  | Free        |       | Fraunhofer's firmware analysis and comparison platform.                                                  |
-| [FirmAE](https://github.com/pr0v3rbs/FirmAE)                     | 2026-06 · ★ 983   | Free        | ▶️    | Emulates router and IoT firmware for dynamic analysis.                                                   |
-| [dji-firmware-tools](https://github.com/o-gs/dji-firmware-tools) | 2026-11 · ★ 2.3k  | Free        |       | Parses DJI firmware packages; do not flash modified images to aircraft you fly.                          |
-| [UEFITool](https://github.com/LongSoft/UEFITool)                 | 2026-12 · ★ 5.8k  | Free        |       | Parses and extracts UEFI firmware images.                                                                |
-| [OFRAK](https://github.com/redballoonsecurity/ofrak)             | 2026-11 · ★ 2.1k  | Free · Paid |       | Unpack, analyse, modify and repack firmware in one framework.                                            |
+| [FirmAE](https://github.com/pr0v3rbs/FirmAE)                     | 2026-06 · ★ 985   | Free        | ▶️    | Emulates router and IoT firmware for dynamic analysis.                                                   |
+| [dji-firmware-tools](https://github.com/o-gs/dji-firmware-tools) | 2026-12 · ★ 2.3k  | Free        |       | Parses DJI firmware packages; do not flash modified images to aircraft you fly.                          |
+| [UEFITool](https://github.com/LongSoft/UEFITool)                 | 2026-12 · ★ 5.9k  | Free        |       | Parses and extracts UEFI firmware images.                                                                |
+| [OFRAK](https://github.com/redballoonsecurity/ofrak)             | 2026-12 · ★ 2.1k  | Free · Paid |       | Unpack, analyse, modify and repack firmware in one framework.                                            |
 | [OpenOCD](https://openocd.org/)                                  | 2026-12 · ★ 2.4k  | Free        | ▶️    | On-chip debugging over JTAG and SWD for hardware you own.                                                |
 | [sigrok](https://sigrok.org/)                                    | website           | Free        |       | Logic analyser software and protocol decoders for UART, SPI, I2C and more.                               |
 
@@ -361,8 +361,8 @@ Read unverified bytecode before you interact with it. Read-only, no wallet neede
 | Tool                                                     | Last push · Stars | Cost             | Flags | Use it when                                                                                                                    |
 | -------------------------------------------------------- | ----------------- | ---------------- | ----- | ------------------------------------------------------------------------------------------------------------------------------ |
 | [heimdall-rs](https://github.com/Jon-Becker/heimdall-rs) | 2026-12 · ★ 1.7k  | Free             |       | Decompile, disassemble and decode unverified contracts. Use release binaries; the default installer is curl to bash over HTTP. |
-| [EVMole](https://github.com/cdump/evmole)                | 2026-11 · ★ 480   | Free             |       | Selectors, arguments, mutability and storage layout from bytecode; has an MCP server (pin its version).                        |
-| [WhatsABI](https://github.com/shazow/whatsabi)           | 2026-10 · ★ 1.2k  | Free             |       | Recovers ABIs and follows proxies to implementations.                                                                          |
+| [EVMole](https://github.com/cdump/evmole)                | 2026-12 · ★ 479   | Free             |       | Selectors, arguments, mutability and storage layout from bytecode; has an MCP server (pin its version).                        |
+| [WhatsABI](https://github.com/shazow/whatsabi)           | 2026-12 · ★ 1.2k  | Free             |       | Recovers ABIs and follows proxies to implementations.                                                                          |
 | [Panoramix](https://github.com/palkeo/panoramix)         | 2024-08 · ★ 957   | Free             | ⚠️    | Python EVM decompiler; a second opinion.                                                                                       |
 | [Dedaub](https://dedaub.com/)                            | website           | Free tier · Paid | ☁️    | Hosted decompiler with Solidity-like output; keep unreleased contracts out.                                                    |
 | [Foundry cast](https://github.com/foundry-rs/foundry)    | 2026-12 · ★ 11k   | Free             |       | `cast code`, `cast storage` on ERC-1967 slots and `cast 4byte` for read-only checks.                                           |
@@ -379,20 +379,20 @@ Agents and plugins driving the engines above, grouped by engine. Treat every mod
 
 | Tool                                                                | Last push · Stars | Cost             | Flags | Use it when                                                                                                                                                             |
 | ------------------------------------------------------------------- | ----------------- | ---------------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [REA](https://github.com/morluto/rea)                               | 2026-12 · ★ 492k  | Free             | ▶️    | One MCP server over twelve target types (Ghidra, IDA, Hopper, JADX, Binwalk, browser, processes). Runtime capture runs targets as you with no sandbox; pin the version. |
+| [REA](https://github.com/morluto/rea)                               | 2026-12 · ★ 500k  | Free             | ▶️    | One MCP server over twelve target types (Ghidra, IDA, Hopper, JADX, Binwalk, browser, processes). Runtime capture runs targets as you with no sandbox; pin the version. |
 | [IDA MCP (official)](https://github.com/HexRaysSA/ida-mcp)          | 2026-12 · ★ 1.8k  | Needs IDA Pro    |       | Hex-Rays' own server over stdio or Streamable HTTP; needs IDA 9.4+ with idalib and Python 3.11+.                                                                        |
 | [IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp)              | 2026-12 · ★ 14k   | Needs IDA Pro    | ▶️    | Popular community server; py_eval, patch and debugger tools are high impact, leave them off.                                                                            |
-| [ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs)                | 2026-12 · ★ 920   | Needs IDA Pro    |       | Headless IDA MCP server in Rust.                                                                                                                                        |
+| [ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs)                | 2026-12 · ★ 925   | Needs IDA Pro    |       | Headless IDA MCP server in Rust.                                                                                                                                        |
 | [Ghidra MCP Server](https://github.com/bethington/ghidra-mcp)       | 2026-12 · ★ 6.5k  | Free             | ▶️    | Actively maintained Ghidra server with 200+ tools including debugging.                                                                                                  |
 | [GhidraMCP](https://github.com/LaurieWired/GhidraMCP)               | 2026-10 · ★ 12k   | Free             |       | The original Ghidra MCP bridge; unauthenticated localhost HTTP.                                                                                                         |
 | [ReVa](https://github.com/cyberkaida/reverse-engineering-assistant) | 2026-12 · ★ 1k    | Free             | ▶️    | Ghidra MCP server with small, context-efficient tools; PyGhidra scripting is on by default.                                                                             |
 | [Binary Ninja MCP](https://docs.binary.ninja/guide/mcp.html)        | website           | Free tier · Paid |       | Built into Binary Ninja; the GUI server works in every edition, headless needs Commercial or Ultimate.                                                                  |
 | [JADX AI MCP](https://github.com/zinja-coder/jadx-ai-mcp)           | 2026-12 · ★ 3.1k  | Free             |       | JADX plugin exposing Android analysis to MCP clients.                                                                                                                   |
-| [radare2 MCP](https://github.com/radareorg/radare2-mcp)             | 2026-11 · ★ 395   | Free             |       | stdio MCP server for radare2.                                                                                                                                           |
-| [r2ai](https://github.com/radareorg/r2ai)                           | 2026-12 · ★ 552   | Free             | ☁️    | LLM-assisted decompilation (decai) and agent mode inside radare2.                                                                                                       |
+| [radare2 MCP](https://github.com/radareorg/radare2-mcp)             | 2026-12 · ★ 397   | Free             |       | stdio MCP server for radare2.                                                                                                                                           |
+| [r2ai](https://github.com/radareorg/r2ai)                           | 2026-12 · ★ 553   | Free             | ☁️    | LLM-assisted decompilation (decai) and agent mode inside radare2.                                                                                                       |
 | [Gepetto](https://github.com/JusticeRage/Gepetto)                   | 2026-08 · ★ 3.5k  | Free             | ☁️    | IDA plugin that explains functions and renames variables; sends code to the chosen provider unless you configure a local model.                                         |
-| [GhidrAssist](https://github.com/symgraph/GhidrAssist)              | 2026-10 · ★ 789   | Free             | ☁️    | LLM chat, RAG and agent mode inside Ghidra; hosted or local models.                                                                                                     |
-| [LLM4Decompile](https://github.com/albertan017/LLM4Decompile)       | 2026-02 · ★ 7.3k  | Free             |       | Open decompilation models that run locally; 27 to 65% of functions re-execute correctly on its benchmark.                                                               |
+| [GhidrAssist](https://github.com/symgraph/GhidrAssist)              | 2026-12 · ★ 788   | Free             | ☁️    | LLM chat, RAG and agent mode inside Ghidra; hosted or local models.                                                                                                     |
+| [LLM4Decompile](https://github.com/albertan017/LLM4Decompile)       | 2026-02 · ★ 7.4k  | Free             |       | Open decompilation models that run locally; 27 to 65% of functions re-execute correctly on its benchmark.                                                               |
 
 **MCP servers at a glance** (from each project's README, 2026-10-10)
 
