@@ -1,710 +1,710 @@
 {
   "horsicq/Detect-It-Easy": {
-    "stars": 12155,
-    "pushed": "2026-12-13",
+    "stars": 12190,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "horsicq/Detect-It-Easy",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "mandiant/capa": {
-    "stars": 6419,
-    "pushed": "2026-12-04",
+    "stars": 6480,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "mandiant/capa",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "mandiant/flare-floss": {
-    "stars": 4266,
-    "pushed": "2026-12-10",
+    "stars": 4271,
+    "pushed": "2026-12-16",
     "archived": false,
     "full": "mandiant/flare-floss",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "VirusTotal/yara-x": {
-    "stars": 1423,
-    "pushed": "2026-12-14",
+    "stars": 1434,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "VirusTotal/yara-x",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "hasherezade/pe-bear": {
-    "stars": 3927,
-    "pushed": "2026-11-30",
+    "stars": 3935,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "hasherezade/pe-bear",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "horsicq/XELFViewer": {
     "stars": 1591,
-    "pushed": "2026-12-13",
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "horsicq/XELFViewer",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "slimm609/checksec": {
-    "stars": 2420,
+    "stars": 2421,
     "pushed": "2026-10-28",
     "archived": false,
     "full": "slimm609/checksec",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "NationalSecurityAgency/ghidra": {
-    "stars": 103063,
-    "pushed": "2026-12-11",
+    "stars": 103630,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "NationalSecurityAgency/ghidra",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "radareorg/radare2": {
-    "stars": 25638,
-    "pushed": "2026-12-15",
+    "stars": 25694,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "radareorg/radare2",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "rizinorg/rizin": {
-    "stars": 4316,
-    "pushed": "2026-12-14",
+    "stars": 4340,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "rizinorg/rizin",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "rizinorg/cutter": {
-    "stars": 20388,
-    "pushed": "2026-12-10",
+    "stars": 20414,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "rizinorg/cutter",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "avast/retdec": {
     "stars": 8681,
     "pushed": "2026-05-26",
     "archived": false,
     "full": "avast/retdec",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "decompiler-explorer/decompiler-explorer": {
-    "stars": 2747,
+    "stars": 2746,
     "pushed": "2026-12-02",
     "archived": false,
     "full": "decompiler-explorer/decompiler-explorer",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "x64dbg/x64dbg": {
-    "stars": 50594,
+    "stars": 50656,
     "pushed": "2026-12-06",
     "archived": false,
     "full": "x64dbg/x64dbg",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "pwndbg/pwndbg": {
-    "stars": 11295,
-    "pushed": "2026-12-14",
+    "stars": 11311,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "pwndbg/pwndbg",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "hugsy/gef": {
-    "stars": 8469,
+    "stars": 8476,
     "pushed": "2026-12-07",
     "archived": false,
     "full": "hugsy/gef",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "rr-debugger/rr": {
-    "stars": 10787,
-    "pushed": "2026-12-14",
+    "stars": 10795,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "rr-debugger/rr",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "eteran/edb-debugger": {
     "stars": 3015,
     "pushed": "2026-12-10",
     "archived": false,
     "full": "eteran/edb-debugger",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "frida/frida": {
-    "stars": 23246,
-    "pushed": "2026-12-12",
+    "stars": 23302,
+    "pushed": "2026-12-16",
     "archived": false,
     "full": "frida/frida",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "unicorn-engine/unicorn": {
-    "stars": 9668,
+    "stars": 9687,
     "pushed": "2026-11-10",
     "archived": false,
     "full": "unicorn-engine/unicorn",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "qilingframework/qiling": {
-    "stars": 6212,
+    "stars": 6218,
     "pushed": "2026-10-23",
     "archived": false,
     "full": "qilingframework/qiling",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "DynamoRIO/dynamorio": {
-    "stars": 3229,
-    "pushed": "2026-12-15",
+    "stars": 3233,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "DynamoRIO/dynamorio",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "angr/angr": {
-    "stars": 9509,
-    "pushed": "2026-12-15",
+    "stars": 9544,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "angr/angr",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "angr/angr-management": {
-    "stars": 1217,
-    "pushed": "2026-12-14",
+    "stars": 1216,
+    "pushed": "2026-12-20",
     "archived": false,
     "full": "angr/angr-management",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "JonathanSalwan/Triton": {
-    "stars": 4396,
+    "stars": 4404,
     "pushed": "2026-12-04",
     "archived": false,
     "full": "JonathanSalwan/Triton",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "cea-sec/miasm": {
-    "stars": 4036,
+    "stars": 4037,
     "pushed": "2026-11-03",
     "archived": false,
     "full": "cea-sec/miasm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "lief-project/LIEF": {
-    "stars": 5710,
-    "pushed": "2026-12-14",
+    "stars": 5715,
+    "pushed": "2026-12-20",
     "archived": false,
     "full": "lief-project/LIEF",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "capstone-engine/capstone": {
-    "stars": 9259,
-    "pushed": "2026-12-13",
+    "stars": 9276,
+    "pushed": "2026-12-20",
     "archived": false,
     "full": "capstone-engine/capstone",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "keystone-engine/keystone": {
-    "stars": 2673,
+    "stars": 2676,
     "pushed": "2026-11-08",
     "archived": false,
     "full": "keystone-engine/keystone",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "google/bindiff": {
-    "stars": 3272,
-    "pushed": "2026-12-03",
+    "stars": 3276,
+    "pushed": "2026-12-16",
     "archived": false,
     "full": "google/bindiff",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "google/binexport": {
-    "stars": 1222,
+    "stars": 1224,
     "pushed": "2026-12-04",
     "archived": false,
     "full": "google/binexport",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "joxeankoret/diaphora": {
-    "stars": 4492,
+    "stars": 4498,
     "pushed": "2026-11-25",
     "archived": false,
     "full": "joxeankoret/diaphora",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "skylot/jadx": {
-    "stars": 52340,
+    "stars": 52413,
     "pushed": "2026-12-14",
     "archived": false,
     "full": "skylot/jadx",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "iBotPeaches/Apktool": {
-    "stars": 27599,
-    "pushed": "2026-12-14",
+    "stars": 27676,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "iBotPeaches/Apktool",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "Konloch/bytecode-viewer": {
-    "stars": 15731,
+    "stars": 15738,
     "pushed": "2026-10-30",
     "archived": false,
     "full": "Konloch/bytecode-viewer",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "sensepost/objection": {
-    "stars": 9561,
+    "stars": 9569,
     "pushed": "2026-10-27",
     "archived": false,
     "full": "sensepost/objection",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "MobSF/Mobile-Security-Framework-MobSF": {
-    "stars": 22527,
+    "stars": 22569,
     "pushed": "2026-12-13",
     "archived": false,
     "full": "MobSF/Mobile-Security-Framework-MobSF",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "icsharpcode/ILSpy": {
-    "stars": 27334,
-    "pushed": "2026-12-14",
+    "stars": 27374,
+    "pushed": "2026-12-20",
     "archived": false,
     "full": "icsharpcode/ILSpy",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "dnSpyEx/dnSpy": {
-    "stars": 11654,
-    "pushed": "2026-12-12",
+    "stars": 11685,
+    "pushed": "2026-12-20",
     "archived": false,
     "full": "dnSpyEx/dnSpy",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "blacktop/ipsw": {
-    "stars": 4062,
-    "pushed": "2026-12-14",
+    "stars": 4086,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "blacktop/ipsw",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "mandiant/GoReSym": {
     "stars": 1149,
     "pushed": "2026-12-02",
     "archived": true,
     "full": "mandiant/GoReSym",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "worawit/blutter": {
-    "stars": 2882,
+    "stars": 2892,
     "pushed": "2026-08-18",
     "archived": false,
     "full": "worawit/blutter",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "Perfare/Il2CppDumper": {
-    "stars": 9758,
+    "stars": 9777,
     "pushed": "2024-08-18",
     "archived": false,
     "full": "Perfare/Il2CppDumper",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "P1sec/hermes-dec": {
-    "stars": 1266,
+    "stars": 1271,
     "pushed": "2026-10-15",
     "archived": false,
     "full": "P1sec/hermes-dec",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "extremecoders-re/pyinstxtractor": {
-    "stars": 4551,
+    "stars": 4550,
     "pushed": "2026-07-22",
     "archived": false,
     "full": "extremecoders-re/pyinstxtractor",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "zrax/pycdc": {
-    "stars": 4694,
+    "stars": 4704,
     "pushed": "2026-04-07",
     "archived": false,
     "full": "zrax/pycdc",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "GDRETools/gdsdecomp": {
-    "stars": 4590,
+    "stars": 4610,
     "pushed": "2026-10-14",
     "archived": false,
     "full": "GDRETools/gdsdecomp",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "electron/asar": {
-    "stars": 2901,
-    "pushed": "2026-12-08",
+    "stars": 2904,
+    "pushed": "2026-12-16",
     "archived": false,
     "full": "electron/asar",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "WebAssembly/wabt": {
-    "stars": 8240,
-    "pushed": "2026-12-10",
+    "stars": 8243,
+    "pushed": "2026-12-15",
     "archived": false,
     "full": "WebAssembly/wabt",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "j4k0xb/webcrack": {
-    "stars": 3105,
+    "stars": 3106,
     "pushed": "2026-12-08",
     "archived": false,
     "full": "j4k0xb/webcrack",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "mitmproxy/mitmproxy": {
-    "stars": 47645,
-    "pushed": "2026-12-14",
+    "stars": 47809,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "mitmproxy/mitmproxy",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "alufers/mitmproxy2swagger": {
-    "stars": 9758,
+    "stars": 9770,
     "pushed": "2026-12-14",
     "archived": false,
     "full": "alufers/mitmproxy2swagger",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "onekey-sec/unblob": {
-    "stars": 2681,
-    "pushed": "2026-12-14",
+    "stars": 2683,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "onekey-sec/unblob",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "ReFirmLabs/binwalk": {
-    "stars": 14802,
+    "stars": 14831,
     "pushed": "2026-08-11",
     "archived": false,
     "full": "ReFirmLabs/binwalk",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "e-m-b-a/emba": {
-    "stars": 3802,
-    "pushed": "2026-12-14",
+    "stars": 3812,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "e-m-b-a/emba",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "fkie-cad/FACT_core": {
     "stars": 1481,
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "fkie-cad/FACT_core",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "pr0v3rbs/FirmAE": {
-    "stars": 985,
+    "stars": 987,
     "pushed": "2026-06-24",
     "archived": false,
     "full": "pr0v3rbs/FirmAE",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "o-gs/dji-firmware-tools": {
-    "stars": 2336,
-    "pushed": "2026-12-14",
+    "stars": 2348,
+    "pushed": "2026-12-17",
     "archived": false,
     "full": "o-gs/dji-firmware-tools",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "Jon-Becker/heimdall-rs": {
-    "stars": 1652,
-    "pushed": "2026-12-13",
+    "stars": 1655,
+    "pushed": "2026-12-20",
     "archived": false,
     "full": "Jon-Becker/heimdall-rs",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "cdump/evmole": {
     "stars": 479,
     "pushed": "2026-12-14",
     "archived": false,
     "full": "cdump/evmole",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "shazow/whatsabi": {
     "stars": 1165,
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-16",
     "archived": false,
     "full": "shazow/whatsabi",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "palkeo/panoramix": {
-    "stars": 957,
+    "stars": 958,
     "pushed": "2024-08-04",
     "archived": false,
     "full": "palkeo/panoramix",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "foundry-rs/foundry": {
-    "stars": 10808,
-    "pushed": "2026-12-15",
+    "stars": 10814,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "foundry-rs/foundry",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "morluto/rea": {
-    "stars": 499549,
-    "pushed": "2026-12-15",
+    "stars": 506363,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "morluto/rea",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "HexRaysSA/ida-mcp": {
-    "stars": 1795,
-    "pushed": "2026-12-07",
+    "stars": 1843,
+    "pushed": "2026-12-17",
     "archived": false,
     "full": "HexRaysSA/ida-mcp",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "mrexodia/ida-pro-mcp": {
-    "stars": 13757,
+    "stars": 13833,
     "pushed": "2026-12-02",
     "archived": false,
     "full": "mrexodia/ida-pro-mcp",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "blacktop/ida-mcp-rs": {
-    "stars": 925,
+    "stars": 927,
     "pushed": "2026-12-14",
     "archived": false,
     "full": "blacktop/ida-mcp-rs",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "bethington/ghidra-mcp": {
-    "stars": 6499,
-    "pushed": "2026-12-13",
+    "stars": 6541,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "bethington/ghidra-mcp",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "LaurieWired/GhidraMCP": {
-    "stars": 12266,
+    "stars": 12363,
     "pushed": "2026-10-10",
     "archived": false,
     "full": "LaurieWired/GhidraMCP",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "cyberkaida/reverse-engineering-assistant": {
-    "stars": 1007,
-    "pushed": "2026-12-14",
+    "stars": 1016,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "cyberkaida/reverse-engineering-assistant",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "zinja-coder/jadx-ai-mcp": {
-    "stars": 3104,
+    "stars": 3117,
     "pushed": "2026-12-01",
     "archived": false,
     "full": "zinja-coder/jadx-ai-mcp",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "radareorg/radare2-mcp": {
-    "stars": 397,
+    "stars": 401,
     "pushed": "2026-12-14",
     "archived": false,
     "full": "radareorg/radare2-mcp",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "radareorg/r2ai": {
-    "stars": 553,
-    "pushed": "2026-12-02",
+    "stars": 558,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "radareorg/r2ai",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "JusticeRage/Gepetto": {
-    "stars": 3496,
+    "stars": 3501,
     "pushed": "2026-08-15",
     "archived": false,
     "full": "JusticeRage/Gepetto",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "symgraph/GhidrAssist": {
-    "stars": 788,
+    "stars": 792,
     "pushed": "2026-12-12",
     "archived": false,
     "full": "symgraph/GhidrAssist",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "albertan017/LLM4Decompile": {
-    "stars": 7365,
+    "stars": 7369,
     "pushed": "2026-02-12",
     "archived": false,
     "full": "albertan017/LLM4Decompile",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "mandiant/flare-vm": {
-    "stars": 9431,
+    "stars": 9452,
     "pushed": "2026-10-07",
     "archived": false,
     "full": "mandiant/flare-vm",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "compiler-explorer/compiler-explorer": {
-    "stars": 19232,
-    "pushed": "2026-12-14",
+    "stars": 19239,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "compiler-explorer/compiler-explorer",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "mytechnotalent/Reverse-Engineering": {
-    "stars": 15371,
-    "pushed": "2026-12-14",
+    "stars": 15406,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "mytechnotalent/Reverse-Engineering",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "guyinatuxedo/nightmare": {
-    "stars": 3329,
+    "stars": 3335,
     "pushed": "2026-02-08",
     "archived": false,
     "full": "guyinatuxedo/nightmare",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "RPISEC/MBE": {
     "stars": 6117,
     "pushed": "2021-12-09",
     "archived": false,
     "full": "RPISEC/MBE",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "OpenZeppelin/ethernaut": {
     "stars": 2353,
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "OpenZeppelin/ethernaut",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "theredguild/damn-vulnerable-defi": {
-    "stars": 1388,
+    "stars": 1390,
     "pushed": "2025-03-21",
     "archived": false,
     "full": "theredguild/damn-vulnerable-defi",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "de4dot/de4dot": {
-    "stars": 7417,
+    "stars": 7413,
     "pushed": "2020-08-29",
     "archived": true,
     "full": "de4dot/de4dot",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "nygard/class-dump": {
-    "stars": 3595,
+    "stars": 3596,
     "pushed": "2022-04-06",
     "archived": false,
     "full": "nygard/class-dump",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "cloudflare/har-sanitizer": {
-    "stars": 252,
+    "stars": 251,
     "pushed": "2026-04-23",
     "archived": true,
     "full": "cloudflare/har-sanitizer",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "pxb1988/dex2jar": {
-    "stars": 13154,
+    "stars": 13149,
     "pushed": "2024-07-21",
     "archived": false,
     "full": "pxb1988/dex2jar",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "WerWolv/ImHex": {
-    "stars": 56322,
-    "pushed": "2026-12-14",
+    "stars": 56398,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "WerWolv/ImHex",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "kaitai-io/kaitai_struct": {
-    "stars": 4753,
+    "stars": 4757,
     "pushed": "2026-12-07",
     "archived": false,
     "full": "kaitai-io/kaitai_struct",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "QBDI/QBDI": {
-    "stars": 1845,
-    "pushed": "2026-12-14",
+    "stars": 1849,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "QBDI/QBDI",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "qemu/qemu": {
-    "stars": 14191,
-    "pushed": "2026-12-10",
+    "stars": 14259,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "qemu/qemu",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "volatilityfoundation/volatility3": {
-    "stars": 4688,
-    "pushed": "2026-12-07",
+    "stars": 4705,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "volatilityfoundation/volatility3",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "hasherezade/pe-sieve": {
-    "stars": 3976,
+    "stars": 3983,
     "pushed": "2026-11-08",
     "archived": false,
     "full": "hasherezade/pe-sieve",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "androguard/androguard": {
-    "stars": 6489,
+    "stars": 6512,
     "pushed": "2026-10-25",
     "archived": false,
     "full": "androguard/androguard",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "Col-E/Recaf": {
-    "stars": 7514,
+    "stars": 7520,
     "pushed": "2026-12-13",
     "archived": false,
     "full": "Col-E/Recaf",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "SamboyCoding/Cpp2IL": {
-    "stars": 3182,
-    "pushed": "2026-11-28",
+    "stars": 3197,
+    "pushed": "2026-12-20",
     "archived": false,
     "full": "SamboyCoding/Cpp2IL",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "httptoolkit/httptoolkit-desktop": {
     "stars": 744,
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-16",
     "archived": false,
     "full": "httptoolkit/httptoolkit-desktop",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "LongSoft/UEFITool": {
-    "stars": 5851,
-    "pushed": "2026-12-14",
+    "stars": 5865,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "LongSoft/UEFITool",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "redballoonsecurity/ofrak": {
-    "stars": 2089,
-    "pushed": "2026-12-10",
+    "stars": 2090,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "redballoonsecurity/ofrak",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "openocd-org/openocd": {
-    "stars": 2413,
-    "pushed": "2026-12-12",
+    "stars": 2421,
+    "pushed": "2026-12-18",
     "archived": false,
     "full": "openocd-org/openocd",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
   "OWASP/mastg": {
-    "stars": 13411,
-    "pushed": "2026-12-12",
+    "stars": 13419,
+    "pushed": "2026-12-21",
     "archived": false,
     "full": "OWASP/mastg",
-    "verified": "2026-12-15"
+    "verified": "2026-12-21"
   },
-  "_refreshed": "2026-12-15"
+  "_refreshed": "2026-12-21"
 }

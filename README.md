@@ -4,7 +4,7 @@
 
 > Tools and learning resources for understanding software you did not write: native binaries, Android and .NET apps, language runtimes, web apps, firmware and smart contracts. Every entry is reviewed for execution and disclosure risk, and maintenance status refreshes weekly from GitHub.
 
-**135 entries · 19 categories · reviewed 2026-10-10 · GitHub data 2026-12-15 · [Browse and search the website](https://edwardtay.github.io/awesome-reverse-engineering/)**
+**135 entries · 19 categories · reviewed 2026-10-10 · GitHub data 2026-12-21 · [Browse and search the website](https://edwardtay.github.io/awesome-reverse-engineering/)**
 
 ## Contents
 
@@ -105,10 +105,10 @@ First fifteen minutes on any file: what is it, what built it, is it packed, what
 | Tool                                                        | Last push · Stars | Cost        | Flags | Use it when                                                                                                |
 | ----------------------------------------------------------- | ----------------- | ----------- | ----- | ---------------------------------------------------------------------------------------------------------- |
 | [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) | 2026-12 · ★ 12k   | Free        |       | Identifies compiler, linker, packer and protector for PE, ELF and Mach-O files.                            |
-| [capa](https://github.com/mandiant/capa)                    | 2026-12 · ★ 6.4k  | Free        |       | Names what a binary can do (encrypt, network, persist) from rules; points you to the functions that do it. |
+| [capa](https://github.com/mandiant/capa)                    | 2026-12 · ★ 6.5k  | Free        |       | Names what a binary can do (encrypt, network, persist) from rules; points you to the functions that do it. |
 | [FLOSS](https://github.com/mandiant/flare-floss)            | 2026-12 · ★ 4.3k  | Free        | ▶️    | Extracts obfuscated and stack-built strings that plain `strings` misses.                                   |
 | [YARA-X](https://github.com/VirusTotal/yara-x)              | 2026-12 · ★ 1.4k  | Free        |       | Rust successor to YARA for pattern-matching rules; turn findings into reusable detections.                 |
-| [PE-bear](https://github.com/hasherezade/pe-bear)           | 2026-11 · ★ 3.9k  | Free        |       | Fast PE header and section viewer for first looks at Windows binaries.                                     |
+| [PE-bear](https://github.com/hasherezade/pe-bear)           | 2026-12 · ★ 3.9k  | Free        |       | Fast PE header and section viewer for first looks at Windows binaries.                                     |
 | [XELFViewer](https://github.com/horsicq/XELFViewer)         | 2026-12 · ★ 1.6k  | Free        |       | ELF header, section and segment viewer.                                                                    |
 | [checksec](https://github.com/slimm609/checksec)            | 2026-10 · ★ 2.4k  | Free        |       | Reports RELRO, canaries, NX, PIE and FORTIFY; now written in Go (`checksec file <bin>`).                   |
 | [pestudio](https://www.winitor.com/)                        | website           | Free · Paid |       | Static Windows executable triage: imports, strings, indicators.                                            |
@@ -140,7 +140,7 @@ The engines everything else plugs into.
 
 | Tool                                            | Last push · Stars | Cost             | Flags    | Use it when                                                                                                                  |
 | ----------------------------------------------- | ----------------- | ---------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| [Ghidra](https://ghidra-sre.org/)               | 2026-12 · ★ 103k  | Free             | 🎭 ▶️    | NSA's decompiler with scripting, BSim similarity search and a team server. Many 2026 advisories: stay on the latest release. |
+| [Ghidra](https://ghidra-sre.org/)               | 2026-12 · ★ 104k  | Free             | 🎭 ▶️    | NSA's decompiler with scripting, BSim similarity search and a team server. Many 2026 advisories: stay on the latest release. |
 | [IDA Pro](https://hex-rays.com/)                | website           | Paid · Free tier | ☁️ 🎭 ▶️ | Industry standard. Free, Home and Pro Essential decompile in the cloud; never use cracked builds.                            |
 | [Binary Ninja](https://binary.ninja/)           | website           | Paid · Free tier | ▶️       | Layered intermediate languages that suit scripting; the free edition includes a local MCP server and debugger.               |
 | [radare2](https://github.com/radareorg/radare2) | 2026-12 · ★ 26k   | Free             | ▶️       | Scriptable command-line framework for quick triage and automation.                                                           |
@@ -301,12 +301,12 @@ The runtime decides the tool. Check this table before opening a disassembler.
 | [blutter](https://github.com/worawit/blutter)                        | 2026-08 · ★ 2.9k  | Free |       | Flutter: analyses Dart AOT snapshots in libapp.so.                                                     |
 | [Il2CppDumper](https://github.com/Perfare/Il2CppDumper)              | 2024-08 · ★ 9.8k  | Free | ⚠️    | Unity IL2CPP: restores class and method metadata.                                                      |
 | [hermes-dec](https://github.com/P1sec/hermes-dec)                    | 2026-10 · ★ 1.3k  | Free |       | React Native Hermes bytecode disassembler and decompiler.                                              |
-| [pyinstxtractor](https://github.com/extremecoders-re/pyinstxtractor) | 2026-07 · ★ 4.6k  | Free |       | PyInstaller: extracts the bundled .pyc files.                                                          |
+| [pyinstxtractor](https://github.com/extremecoders-re/pyinstxtractor) | 2026-07 · ★ 4.5k  | Free |       | PyInstaller: extracts the bundled .pyc files.                                                          |
 | [pycdc](https://github.com/zrax/pycdc)                               | 2026-04 · ★ 4.7k  | Free |       | Python bytecode decompiler.                                                                            |
 | [GDRE Tools](https://github.com/GDRETools/gdsdecomp)                 | 2026-10 · ★ 4.6k  | Free |       | Godot: recovers projects and decompiles GDScript.                                                      |
 | [@electron/asar](https://github.com/electron/asar)                   | 2026-12 · ★ 2.9k  | Free |       | Electron: extract app.asar to read the app's JavaScript; pin the version.                              |
 | [WABT](https://github.com/WebAssembly/wabt)                          | 2026-12 · ★ 8.2k  | Free |       | WebAssembly: wasm2wat, wasm-objdump and wasm-decompile to C-like pseudocode.                           |
-| [Cpp2IL](https://github.com/SamboyCoding/Cpp2IL)                     | 2026-11 · ★ 3.2k  | Free |       | Unity IL2CPP to IL recovery; work in progress, check supported Unity versions, use on your own builds. |
+| [Cpp2IL](https://github.com/SamboyCoding/Cpp2IL)                     | 2026-12 · ★ 3.2k  | Free |       | Unity IL2CPP to IL recovery; work in progress, check supported Unity versions, use on your own builds. |
 
 
 <p align="right">(<a href="#contents">back to top</a>)</p>
@@ -342,7 +342,7 @@ Extraction, emulation and audit of device images you own.
 | [binwalk](https://github.com/ReFirmLabs/binwalk)                 | 2026-08 · ★ 15k   | Free        |       | Signature scanning and entropy analysis (v3 is a Rust rewrite); never extract as root.                   |
 | [EMBA](https://github.com/e-m-b-a/emba)                          | 2026-12 · ★ 3.8k  | Free        | ▶️    | Full firmware audit with emulation, SBOM and CVE report; uses sudo, dedicated VM only.                   |
 | [FACT](https://github.com/fkie-cad/FACT_core)                    | 2026-12 · ★ 1.5k  | Free        |       | Fraunhofer's firmware analysis and comparison platform.                                                  |
-| [FirmAE](https://github.com/pr0v3rbs/FirmAE)                     | 2026-06 · ★ 985   | Free        | ▶️    | Emulates router and IoT firmware for dynamic analysis.                                                   |
+| [FirmAE](https://github.com/pr0v3rbs/FirmAE)                     | 2026-06 · ★ 987   | Free        | ▶️    | Emulates router and IoT firmware for dynamic analysis.                                                   |
 | [dji-firmware-tools](https://github.com/o-gs/dji-firmware-tools) | 2026-12 · ★ 2.3k  | Free        |       | Parses DJI firmware packages; do not flash modified images to aircraft you fly.                          |
 | [UEFITool](https://github.com/LongSoft/UEFITool)                 | 2026-12 · ★ 5.9k  | Free        |       | Parses and extracts UEFI firmware images.                                                                |
 | [OFRAK](https://github.com/redballoonsecurity/ofrak)             | 2026-12 · ★ 2.1k  | Free · Paid |       | Unpack, analyse, modify and repack firmware in one framework.                                            |
@@ -363,7 +363,7 @@ Read unverified bytecode before you interact with it. Read-only, no wallet neede
 | [heimdall-rs](https://github.com/Jon-Becker/heimdall-rs) | 2026-12 · ★ 1.7k  | Free             |       | Decompile, disassemble and decode unverified contracts. Use release binaries; the default installer is curl to bash over HTTP. |
 | [EVMole](https://github.com/cdump/evmole)                | 2026-12 · ★ 479   | Free             |       | Selectors, arguments, mutability and storage layout from bytecode; has an MCP server (pin its version).                        |
 | [WhatsABI](https://github.com/shazow/whatsabi)           | 2026-12 · ★ 1.2k  | Free             |       | Recovers ABIs and follows proxies to implementations.                                                                          |
-| [Panoramix](https://github.com/palkeo/panoramix)         | 2024-08 · ★ 957   | Free             | ⚠️    | Python EVM decompiler; a second opinion.                                                                                       |
+| [Panoramix](https://github.com/palkeo/panoramix)         | 2024-08 · ★ 958   | Free             | ⚠️    | Python EVM decompiler; a second opinion.                                                                                       |
 | [Dedaub](https://dedaub.com/)                            | website           | Free tier · Paid | ☁️    | Hosted decompiler with Solidity-like output; keep unreleased contracts out.                                                    |
 | [Foundry cast](https://github.com/foundry-rs/foundry)    | 2026-12 · ★ 11k   | Free             |       | `cast code`, `cast storage` on ERC-1967 slots and `cast 4byte` for read-only checks.                                           |
 | [evm.codes](https://www.evm.codes/)                      | website           | Free             |       | Interactive opcode reference and playground.                                                                                   |
@@ -379,19 +379,19 @@ Agents and plugins driving the engines above, grouped by engine. Treat every mod
 
 | Tool                                                                | Last push · Stars | Cost             | Flags | Use it when                                                                                                                                                             |
 | ------------------------------------------------------------------- | ----------------- | ---------------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [REA](https://github.com/morluto/rea)                               | 2026-12 · ★ 500k  | Free             | ▶️    | One MCP server over twelve target types (Ghidra, IDA, Hopper, JADX, Binwalk, browser, processes). Runtime capture runs targets as you with no sandbox; pin the version. |
+| [REA](https://github.com/morluto/rea)                               | 2026-12 · ★ 506k  | Free             | ▶️    | One MCP server over twelve target types (Ghidra, IDA, Hopper, JADX, Binwalk, browser, processes). Runtime capture runs targets as you with no sandbox; pin the version. |
 | [IDA MCP (official)](https://github.com/HexRaysSA/ida-mcp)          | 2026-12 · ★ 1.8k  | Needs IDA Pro    |       | Hex-Rays' own server over stdio or Streamable HTTP; needs IDA 9.4+ with idalib and Python 3.11+.                                                                        |
 | [IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp)              | 2026-12 · ★ 14k   | Needs IDA Pro    | ▶️    | Popular community server; py_eval, patch and debugger tools are high impact, leave them off.                                                                            |
-| [ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs)                | 2026-12 · ★ 925   | Needs IDA Pro    |       | Headless IDA MCP server in Rust.                                                                                                                                        |
+| [ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs)                | 2026-12 · ★ 927   | Needs IDA Pro    |       | Headless IDA MCP server in Rust.                                                                                                                                        |
 | [Ghidra MCP Server](https://github.com/bethington/ghidra-mcp)       | 2026-12 · ★ 6.5k  | Free             | ▶️    | Actively maintained Ghidra server with 200+ tools including debugging.                                                                                                  |
 | [GhidraMCP](https://github.com/LaurieWired/GhidraMCP)               | 2026-10 · ★ 12k   | Free             |       | The original Ghidra MCP bridge; unauthenticated localhost HTTP.                                                                                                         |
 | [ReVa](https://github.com/cyberkaida/reverse-engineering-assistant) | 2026-12 · ★ 1k    | Free             | ▶️    | Ghidra MCP server with small, context-efficient tools; PyGhidra scripting is on by default.                                                                             |
 | [Binary Ninja MCP](https://docs.binary.ninja/guide/mcp.html)        | website           | Free tier · Paid |       | Built into Binary Ninja; the GUI server works in every edition, headless needs Commercial or Ultimate.                                                                  |
 | [JADX AI MCP](https://github.com/zinja-coder/jadx-ai-mcp)           | 2026-12 · ★ 3.1k  | Free             |       | JADX plugin exposing Android analysis to MCP clients.                                                                                                                   |
-| [radare2 MCP](https://github.com/radareorg/radare2-mcp)             | 2026-12 · ★ 397   | Free             |       | stdio MCP server for radare2.                                                                                                                                           |
-| [r2ai](https://github.com/radareorg/r2ai)                           | 2026-12 · ★ 553   | Free             | ☁️    | LLM-assisted decompilation (decai) and agent mode inside radare2.                                                                                                       |
+| [radare2 MCP](https://github.com/radareorg/radare2-mcp)             | 2026-12 · ★ 401   | Free             |       | stdio MCP server for radare2.                                                                                                                                           |
+| [r2ai](https://github.com/radareorg/r2ai)                           | 2026-12 · ★ 558   | Free             | ☁️    | LLM-assisted decompilation (decai) and agent mode inside radare2.                                                                                                       |
 | [Gepetto](https://github.com/JusticeRage/Gepetto)                   | 2026-08 · ★ 3.5k  | Free             | ☁️    | IDA plugin that explains functions and renames variables; sends code to the chosen provider unless you configure a local model.                                         |
-| [GhidrAssist](https://github.com/symgraph/GhidrAssist)              | 2026-12 · ★ 788   | Free             | ☁️    | LLM chat, RAG and agent mode inside Ghidra; hosted or local models.                                                                                                     |
+| [GhidrAssist](https://github.com/symgraph/GhidrAssist)              | 2026-12 · ★ 792   | Free             | ☁️    | LLM chat, RAG and agent mode inside Ghidra; hosted or local models.                                                                                                     |
 | [LLM4Decompile](https://github.com/albertan017/LLM4Decompile)       | 2026-02 · ★ 7.4k  | Free             |       | Open decompilation models that run locally; 27 to 65% of functions re-execute correctly on its benchmark.                                                               |
 
 **MCP servers at a glance** (from each project's README, 2026-10-10)
@@ -416,7 +416,7 @@ Where all of the above should run.
 
 | Tool                                                                                                                                     | Last push · Stars | Cost | Flags | Use it when                                                                                  |
 | ---------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ---- | ----- | -------------------------------------------------------------------------------------------- |
-| [FLARE-VM](https://github.com/mandiant/flare-vm)                                                                                         | 2026-10 · ★ 9.4k  | Free |       | Windows analysis VM build scripts; install only in a VM and switch to host-only after setup. |
+| [FLARE-VM](https://github.com/mandiant/flare-vm)                                                                                         | 2026-10 · ★ 9.5k  | Free |       | Windows analysis VM build scripts; install only in a VM and switch to host-only after setup. |
 | [REMnux](https://remnux.org/)                                                                                                            | website           | Free |       | Ubuntu-based analysis distro and appliance; check the published SHA-256.                     |
 | [VMware Workstation Pro](https://blogs.vmware.com/cloud-foundation/2024/11/11/vmware-fusion-and-workstation-are-now-free-for-all-users/) | website           | Free |       | Free for all users since Nov 2024; patch it and the guest tools.                             |
 
